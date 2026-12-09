@@ -4,7 +4,7 @@
 
 # Ahmed's Minecraft
 
-**A voxel sandbox game built from scratch in Python with Pygame and OpenGL.**
+**A basic Minecraft game built from scratch in Python with Pygame and OpenGL.**
 
 Procedurally generated worlds · Survival & Creative modes · Hostile mobs · Day/night cycle · Instant structure building
 
