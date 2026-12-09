@@ -1,0 +1,10 @@
+{
+    "id": 42,
+    "name": "iron_block",
+    "texture": {
+        "all": {
+            "x": 6,
+            "y": 1
+        }
+    }
+}

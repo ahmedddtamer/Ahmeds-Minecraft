@@ -1,0 +1,15 @@
+{
+    "id": 5,
+    "name": "oak_planks",
+    "texture": {
+        "all": {
+            "x": 4,
+            "y": 0
+        }
+    },
+    "sounds": {
+        "place": "wood/place.mp3",
+        "break": "wood/break.ogg",
+        "walk": "wood/walk.mp3"
+    }
+}

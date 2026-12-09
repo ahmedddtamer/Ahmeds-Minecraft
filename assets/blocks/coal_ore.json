@@ -1,0 +1,10 @@
+{
+    "id": 16,
+    "name": "coal_ore",
+    "texture": {
+        "all": {
+            "x": 2,
+            "y": 2
+        }
+    }
+}

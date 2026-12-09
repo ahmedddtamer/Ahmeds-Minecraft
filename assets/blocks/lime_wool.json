@@ -1,0 +1,10 @@
+{
+    "id": 105,
+    "name": "lime_wool",
+    "texture": {
+        "all": {
+            "x": 6,
+            "y": 13
+        }
+    }
+}

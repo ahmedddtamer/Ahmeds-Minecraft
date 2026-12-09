@@ -1,0 +1,11 @@
+Model Information:
+* title:	Minecraft Wooden Sword
+* source:	https://sketchfab.com/3d-models/minecraft-wooden-sword-a079d87841f440ea9aa5f98d23916f96
+* author:	EnvyMe2010 (https://sketchfab.com/EnvyMe2010)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Minecraft Wooden Sword" (https://sketchfab.com/3d-models/minecraft-wooden-sword-a079d87841f440ea9aa5f98d23916f96) by EnvyMe2010 (https://sketchfab.com/EnvyMe2010) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

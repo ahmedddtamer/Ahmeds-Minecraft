@@ -1,0 +1,11 @@
+Model Information:
+* title:	minecraft pixel Burger
+* source:	https://sketchfab.com/3d-models/minecraft-pixel-burger-2e7eca95885f4e67a849df6e36831a48
+* author:	Maps (https://sketchfab.com/MapsKurlk)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "minecraft pixel Burger" (https://sketchfab.com/3d-models/minecraft-pixel-burger-2e7eca95885f4e67a849df6e36831a48) by Maps (https://sketchfab.com/MapsKurlk) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,10 @@
+{
+    "id": 41,
+    "name": "gold_block",
+    "texture": {
+        "all": {
+            "x": 7,
+            "y": 1
+        }
+    }
+}

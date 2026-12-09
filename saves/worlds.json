@@ -1,0 +1,19 @@
+{
+  "worlds": [
+    {
+      "name": "test",
+      "file": "level.ls",
+      "mode": "survival"
+    },
+    {
+      "name": "hello",
+      "file": "hello.ls",
+      "mode": "creative"
+    },
+    {
+      "name": "final",
+      "file": "final.ls",
+      "mode": "survival"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyz
+
+# Player data (worlds & settings are created at runtime)
+saves/
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

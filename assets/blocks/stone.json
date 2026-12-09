@@ -1,0 +1,16 @@
+{
+    "id": 1,
+    "name": "stone",
+    "texture": {
+        "all": {
+            "x": 1,
+            "y": 0
+        }
+    },
+    
+   "sounds": {
+    "break": "stone/stone_break.ogg",
+    "place": "stone/stone_place.ogg",
+    "walk": "stone/stone_walk.ogg"
+    }
+}

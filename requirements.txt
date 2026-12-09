@@ -1,0 +1,5 @@
+pygame>=2.5.0
+PyOpenGL>=3.1.7
+numpy>=1.26
+scipy>=1.11
+perlin-noise>=1.12

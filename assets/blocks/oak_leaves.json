@@ -1,0 +1,16 @@
+{
+    "id": 18,
+    "name": "oak_leaves",
+    "transparent": true,
+    "texture": {
+        "all": {
+            "x": 4,
+            "y": 3
+        }
+    },
+    "sounds": {
+        "break": "grass/break.ogg",
+        "place": "grass/place.ogg",
+        "walk": "grass/break.ogg"
+    }
+}

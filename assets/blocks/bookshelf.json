@@ -1,0 +1,18 @@
+{
+    "id": 47,
+    "name": "bookshelf",
+    "texture": {
+        "top": {
+            "x": 4,
+            "y": 0
+        },
+        "bottom": {
+            "x": 4,
+            "y": 0
+        },
+        "sides": {
+            "x": 3,
+            "y": 2
+        }
+    }
+}

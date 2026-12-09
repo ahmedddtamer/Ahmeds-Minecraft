@@ -1,0 +1,10 @@
+{
+    "id": 103,
+    "name": "light_blue_wool",
+    "texture": {
+        "all": {
+            "x": 4,
+            "y": 13
+        }
+    }
+}

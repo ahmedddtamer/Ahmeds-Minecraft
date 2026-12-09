@@ -1,0 +1,11 @@
+{
+    "id": 7,
+    "name": "bedrock",
+    "unbreakable": true,
+    "texture": {
+        "all": {
+            "x": 1,
+            "y": 1
+        }
+    }
+}

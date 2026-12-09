@@ -1,0 +1,10 @@
+{
+    "id": 102,
+    "name": "magenta_wool",
+    "texture": {
+        "all": {
+            "x": 3,
+            "y": 13
+        }
+    }
+}

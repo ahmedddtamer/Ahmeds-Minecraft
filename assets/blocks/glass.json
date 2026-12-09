@@ -1,0 +1,14 @@
+{
+    "id": 20,
+    "name": "glass",
+    "transparent": true,
+    "texture": {
+        "all": {
+            "x": 1,
+            "y": 3
+        }
+    },
+    "sounds": {
+        "break": "glass/break.ogg"
+    }
+}

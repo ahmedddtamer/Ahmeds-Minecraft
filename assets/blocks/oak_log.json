@@ -1,0 +1,23 @@
+{
+    "id": 17,
+    "name": "oak_log",
+    "texture": {
+        "top": {
+            "x": 5,
+            "y": 1
+        },
+        "bottom": {
+            "x": 5,
+            "y": 1
+        },
+        "sides": {
+            "x": 4,
+            "y": 1
+        }
+    },
+    "sounds": {
+        "place": "wood/place.mp3",
+        "break": "wood/break.ogg",
+        "walk": "wood/walk.mp3"
+    }
+}

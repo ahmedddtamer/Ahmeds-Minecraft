@@ -1,0 +1,8 @@
+{
+  "sound": 0.25,
+  "sensitivity": 0.6929411764705882,
+  "render_distance": 4,
+  "hud_scale": 3,
+  "high_contrast": true,
+  "reduce_camera_shake": false
+}

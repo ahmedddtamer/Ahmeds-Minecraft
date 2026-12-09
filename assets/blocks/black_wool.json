@@ -1,0 +1,10 @@
+{
+    "id": 115,
+    "name": "black_wool",
+    "texture": {
+        "all": {
+            "x": 0,
+            "y": 14
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "id": 2,
+    "name": "grass_block",
+    "texture": {
+        "top": {
+            "x": 0,
+            "y": 0
+        },
+        "bottom": {
+            "x": 2,
+            "y": 0
+        },
+        "sides": {
+            "x": 3,
+            "y": 0
+        }
+    },
+    "sounds": {
+        "break": "grass/break.ogg",
+        "place": "grass/place.ogg",
+        "walk": "grass/break.ogg"
+    }
+}

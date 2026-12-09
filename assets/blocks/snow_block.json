@@ -1,0 +1,10 @@
+{
+    "id": 80,
+    "name": "snow_block",
+    "texture": {
+        "all": {
+            "x": 2,
+            "y": 4
+        }
+    }
+}

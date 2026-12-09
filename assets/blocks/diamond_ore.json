@@ -1,0 +1,10 @@
+{
+    "id": 56,
+    "name": "diamond_ore",
+    "texture": {
+        "all": {
+            "x": 2,
+            "y": 3
+        }
+    }
+}

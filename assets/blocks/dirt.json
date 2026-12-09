@@ -1,0 +1,15 @@
+{
+    "id": 3,
+    "name": "dirt",
+    "texture": {
+        "all": {
+            "x": 2,
+            "y": 0
+        }
+    },
+    "sounds": {
+        "break": "grass/break.ogg",
+        "place": "grass/place.ogg",
+        "walk": "grass/break.ogg"
+    }
+}
