@@ -49,14 +49,12 @@ The project is data-driven: blocks, textures, sounds and the hotbar layout are d
 ## Features
 
 ### Gameplay
+https://github.com/user-attachments/assets/ad92ce78-5ffc-4cef-9bb3-95a89e813419
+
 - **Two game modes** — *Survival* (health, hunger, enemies) and *Creative* (free flight, no threats).
 - **Multiple worlds** — create, load and delete worlds from an in-game world-select menu.
 - **Place and break blocks** with a voxel raycast, block outline highlight, and per-block sounds and break particles.
-- **Creative Build menu** — instantly construct a **house**, **tree**, **bridge** or *
-
-https://github.com/user-attachments/assets/ad92ce78-5ffc-4cef-9bb3-95a89e813419
-
-*tower** in front of you.
+- **Creative Build menu** — instantly construct a **house**, **tree**, **bridge** or **tower** in front of you.
 - **Undo** — revert block edits (and entire structures) with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.
 - **Day/night cycle** with a smooth sky-colour gradient, fog that matches the sky, and a night tint.
 - **43 block types** including ores, wool in 16 colours, glass, bricks, bookshelf, TNT, crafting table and furnace.
