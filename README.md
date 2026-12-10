@@ -45,9 +45,6 @@ It is built on top of [simplecode3's Minecraft-Clone](https://github.com/simplec
 
 The project is data-driven: blocks, textures, sounds and the hotbar layout are defined in plain JSON files, so adding a new block takes a few lines and no code changes.
 
-## Gameplay
-
-https://github.com/user-attachments/assets/21c1c3fd-02a2-4e58-8714-e8007d404714
 
 ## Features
 
